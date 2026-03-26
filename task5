@@ -1,0 +1,6 @@
+shopping_list= ['Posho', 'Books', 'Panga', 'Mangoes', 'Sandles']
+print(shopping_list)
+
+#alphabetical order
+shopping_list.sort()
+print(shopping_list)

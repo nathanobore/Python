@@ -1,0 +1,5 @@
+First_Name=input("Enter your first name\n")
+Last_Name=input("Enter your last name\n")
+FullName=First_Name + Last_Name #Addition(+)
+print(FullName)
+print(First_Name *4) #Multiplication(*)

@@ -1,0 +1,7 @@
+Full_Name = input("Please enter your full name\n")
+print(Full_Name.upper())
+print(Full_Name.capitalize())
+print(Full_Name.title())
+print(Full_Name.lower())
+print(Full_Name [0:3])
+print('The length of your name is ', len(Full_Name))
